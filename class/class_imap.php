@@ -36,6 +36,13 @@ class_imap.php,  2011-Oct
 
 if(!(class_exists("class_imap")))
 if(function_exists("imap_open")){
+/**
+ * Class class_imap
+ *
+ * TODO: add class description.
+ *
+ * @package Camaroes
+ */
 class class_imap
 {
 var $imap_server = "localhost";
