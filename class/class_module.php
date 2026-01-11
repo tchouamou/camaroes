@@ -48,6 +48,13 @@ if(!(class_exists("class_module"))){
  * @access public
  **/
 
+/**
+ * Class class_module
+ *
+ * TODO: add class description.
+ *
+ * @package Camaroes
+ */
  class class_module {
     var $config = array();
 
