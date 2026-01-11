@@ -45,6 +45,13 @@ if(!(class_exists("class_windows"))){
  * @version $Id$
  * @access public
  **/
+/**
+ * Class class_windows
+ *
+ * TODO: add class description.
+ *
+ * @package Camaroes
+ */
 class class_windows {
 
 //     var $config = array();
