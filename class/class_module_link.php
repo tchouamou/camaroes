@@ -51,6 +51,13 @@ if(!(class_exists("class_module_link"))){
  * @access public
  **/
 
+/**
+ * Class class_module_link
+ *
+ * TODO: add class description.
+ *
+ * @package Camaroes
+ */
  class class_module_link {
 
     var $config = array();
@@ -143,6 +150,13 @@ if(!(class_exists("class_module_link"))){
 }
 
     //@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
+/**
+ * Class info_link
+ *
+ * TODO: add class description.
+ *
+ * @package Camaroes
+ */
  class info_link {
     var $type = "";
     var $state = "";
