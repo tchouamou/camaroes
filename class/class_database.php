@@ -42,6 +42,13 @@ class_database.php,Ver 3.0  2011-July 10:36:59
 // !!!!!!!!!!!Security and authorisation!!!!!!!!!!!!!!!
 // !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
 if(!(class_exists("class_database"))){
+/**
+ * Class class_database
+ *
+ * TODO: add class description.
+ *
+ * @package Camaroes
+ */
 class class_database
 {
 	var $return_type = "";
