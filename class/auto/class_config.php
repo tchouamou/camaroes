@@ -31,6 +31,13 @@ include_once($cmr->get_path("index") . "control.php"); //to control access
     // ==========
 // ==============================================        
 if(!(class_exists("config_class"))){
+/**
+ * Class config_class
+ *
+ * TODO: add class description.
+ *
+ * @package Camaroes
+ */
     class config_class{
         
         /**
