@@ -52,6 +52,13 @@ include_once($cmr->get_path("index") . "fpdf/fpdf.php");
 
 if(!(class_exists("class_pdf"))){
 
+/**
+ * Class class_pdf
+ *
+ * TODO: add class description.
+ *
+ * @package Camaroes
+ */
 class class_pdf extends FPDF
 {
 var $B;
@@ -188,7 +195,7 @@ function WriteHTML($html)
 		else
 		{
 			//Tag
-			if($e{0}=='/')
+			if($e[0]=='/')
 				$this->CloseTag(strtoupper(substr($e,1)));
 			else
 			{
